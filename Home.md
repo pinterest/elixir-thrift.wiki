@@ -1,1 +1,2 @@
-Welcome to the elixir-thrift wiki!
+Hi,
+<h1>enz0 was here</h1>
